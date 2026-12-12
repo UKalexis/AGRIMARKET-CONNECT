@@ -1,0 +1,245 @@
+
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <meta name="description" content="AgriMarket Connect connects farmers directly with customers and agricultural markets.">
+    <title>AgriMarket Connect | Home</title>
+    <link rel="stylesheet" href="style.css">
+    <script src="script.js" defer></script>
+</head>
+<body>
+
+<header class="header">
+    <div class="container nav-container">
+        <a href="index.html" class="brand">
+            <img src="images/WhatsApp Image 2026-12-12 at 18.05.38.jpg" alt="AgriMarket Connect Logo">
+            <span>AgriMarket <strong>Connect</strong></span>
+        </a>
+
+        <button class="menu-toggle" id="menuToggle" aria-label="Open navigation">
+            ☰
+        </button>
+
+        <nav id="navMenu">
+            <a href="index.html" class="active">Home</a>
+            <a href="about.html">About Us</a>
+            <a href="contact.html">Contact</a>
+            <a href="#products" class="nav-button">Explore Products</a>
+        </nav>
+    </div>
+</header>
+
+<main>
+
+    <section class="hero">
+        <div class="hero-overlay"></div>
+        <div class="container hero-content">
+            <span class="hero-tag">WELCOME TO AGRIMARKET CONNECT</span>
+            <h1>Connecting Farmers to <span>Better Markets</span></h1>
+            <p>
+                Discover fresh agricultural products, connect directly with
+                farmers and create better opportunities for agricultural
+                businesses.
+            </p>
+            <div class="hero-buttons">
+                <a href="#products" class="btn btn-primary">Explore Products</a>
+                <a href="about.html" class="btn btn-outline">Learn More</a>
+            </div>
+        </div>
+    </section>
+
+    <section class="intro section-padding">
+        <div class="container intro-grid">
+            <div>
+                <span class="section-tag">AGRICULTURE AND TECHNOLOGY</span>
+                <h2>Bringing Farmers and Customers Together</h2>
+                <p>
+                    Many farmers face challenges finding reliable markets
+                    for their agricultural products. Customers also find it
+                    difficult to connect directly with farmers.
+                </p>
+                <p>
+                    AgriMarket Connect provides a digital platform where
+                    farmers can showcase their products and customers can
+                    discover available agricultural produce.
+                </p>
+                <a href="about.html" class="text-link">Discover Our Mission →</a>
+            </div>
+
+            <div class="intro-image">
+                <img src="https://images.unsplash.com/photo-1500382017468-9049fed747ef?w=900"
+                     alt="Beautiful green agricultural farm">
+            </div>
+        </div>
+    </section>
+
+    <section class="features section-padding">
+        <div class="container">
+            <div class="section-heading">
+                <span class="section-tag">WHAT WE OFFER</span>
+                <h2>Making Agricultural Markets Easier</h2>
+                <p>Our platform creates opportunities for farmers and customers.</p>
+            </div>
+
+            <div class="feature-grid">
+                <article class="feature-card">
+                    <div class="feature-icon">🌱</div>
+                    <h3>For Farmers</h3>
+                    <p>
+                        Showcase agricultural products and reach potential
+                        customers through one digital platform.
+                    </p>
+                </article>
+
+                <article class="feature-card">
+                    <div class="feature-icon">🛒</div>
+                    <h3>For Customers</h3>
+                    <p>
+                        Discover fresh agricultural products and find
+                        information about available produce.
+                    </p>
+                </article>
+
+                <article class="feature-card">
+                    <div class="feature-icon">🤝</div>
+                    <h3>Direct Connection</h3>
+                    <p>
+                        Encourage communication between farmers and
+                        customers to improve market access.
+                    </p>
+                </article>
+            </div>
+        </div>
+    </section>
+
+    <section class="products section-padding" id="products">
+        <div class="container">
+            <div class="section-heading">
+                <span class="section-tag">OUR AGRICULTURAL PRODUCTS</span>
+                <h2>Explore Fresh Products</h2>
+                <p>Discover some of the agricultural products available on our platform.</p>
+            </div>
+
+            <div class="search-box">
+                <input type="text" id="productSearch"
+                       placeholder="Search products, e.g. maize, beans, tomatoes...">
+                <button id="searchButton">Search</button>
+            </div>
+
+            <div class="product-grid" id="productGrid">
+
+                <article class="product-card" data-name="maize cereals">
+                    <img src="https://images.unsplash.com/photo-1551754655-cd27e38d2076?w=700"
+                         alt="Fresh maize">
+                    <div class="product-info">
+                        <span class="product-category">CEREALS</span>
+                        <h3>Fresh Maize</h3>
+                        <p>Quality maize harvested by local farmers.</p>
+                        <a href="contact.html" class="product-link">Contact Us →</a>
+                    </div>
+                </article>
+
+                <article class="product-card" data-name="tomatoes vegetables">
+                    <img src="https://images.unsplash.com/photo-1546094096-0df4bcaaa337?w=700"
+                         alt="Fresh tomatoes">
+                    <div class="product-info">
+                        <span class="product-category">VEGETABLES</span>
+                        <h3>Fresh Tomatoes</h3>
+                        <p>Fresh tomatoes for households and businesses.</p>
+                        <a href="contact.html" class="product-link">Contact Us →</a>
+                    </div>
+                </article>
+
+                <article class="product-card" data-name="bananas fruits">
+                    <img src="https://images.unsplash.com/photo-1571771894821-ce9b6c11b08e?w=700"
+                         alt="Fresh bananas">
+                    <div class="product-info">
+                        <span class="product-category">FRUITS</span>
+                        <h3>Fresh Bananas</h3>
+                        <p>Locally produced bananas for different markets.</p>
+                        <a href="contact.html" class="product-link">Contact Us →</a>
+                    </div>
+                </article>
+
+                <article class="product-card" data-name="beans cereals">
+                    <img src="https://images.unsplash.com/photo-1515543904379-3d757afe72e4?w=700"
+                         alt="Beans">
+                    <div class="product-info">
+                        <span class="product-category">CEREALS</span>
+                        <h3>Quality Beans</h3>
+                        <p>Nutritious beans supplied by local farmers.</p>
+                        <a href="contact.html" class="product-link">Contact Us →</a>
+                    </div>
+                </article>
+
+                <article class="product-card" data-name="potatoes vegetables">
+                    <img src="https://images.unsplash.com/photo-1518977676601-b53f82aba655?w=700"
+                         alt="Fresh potatoes">
+                    <div class="product-info">
+                        <span class="product-category">ROOT CROPS</span>
+                        <h3>Fresh Potatoes</h3>
+                        <p>Good-quality potatoes for different customers.</p>
+                        <a href="contact.html" class="product-link">Contact Us →</a>
+                    </div>
+                </article>
+
+                <article class="product-card" data-name="avocado fruits">
+                    <img src="https://images.unsplash.com/photo-1523049673857-eb18f1d7b578?w=700"
+                         alt="Fresh avocados">
+                    <div class="product-info">
+                        <span class="product-category">FRUITS</span>
+                        <h3>Fresh Avocados</h3>
+                        <p>Fresh avocados from agricultural producers.</p>
+                        <a href="contact.html" class="product-link">Contact Us →</a>
+                    </div>
+                </article>
+
+            </div>
+
+            <p id="noResults" class="no-results" hidden>
+                No products found. Please try another search.
+            </p>
+        </div>
+    </section>
+
+    <section class="call-to-action">
+        <div class="container cta-content">
+            <h2>Are You a Farmer or a Customer?</h2>
+            <p>Join us in creating stronger agricultural market connections.</p>
+            <a href="contact.html" class="btn btn-primary">Get in Touch</a>
+        </div>
+    </section>
+
+</main>
+
+<footer class="footer">
+    <div class="container footer-content">
+        <div>
+            <h3>AgriMarket Connect</h3>
+            <p>Connecting farmers to better markets through technology.</p>
+        </div>
+
+        <div>
+            <h3>Quick Links</h3>
+            <a href="index.html">Home</a>
+            <a href="about.html">About Us</a>
+            <a href="contact.html">Contact</a>
+        </div>
+
+        <div>
+            <h3>Our Services</h3>
+            <p>Farmer Connections</p>
+            <p>Product Discovery</p>
+            <p>Market Information</p>
+        </div>
+    </div>
+
+    <div class="footer-bottom">
+        <p>&copy; 2026 ALEXIS AgriMarket Connect. All Rights Reserved.</p>
+    </div>
+</footer>
+
+</body>
+</html>
